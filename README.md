@@ -1,4 +1,13 @@
 # LDES Data Migrator
+
+> ⚠️ **Warning!**
+>
+> **This page has been archived. All documentation, source code, Docker images, and release information for the LDES software have been moved to the open-source project at [openldes.org](https://openldes.org).**
+>
+> **This page was originally created for the completed VSDS project, funded under the European Recovery and Resilience Facility (RRF) as part of NextGenerationEU and aligned with EU digital transformation strategies.**
+>
+> You can find the new source code at: https://github.com/orgs/OpenLDES/repositories 
+
 This tool allows to migrate the LDES member data from a LDES Server 2.x database to a LDES Server 3.x by directly reading the member data from a MongoDB document collection, using a Kafka topic as an intermediary storage for this member data and finally using the LDES Server's Kafka consumer capability to ingest the data members into its Postgres database.
 
 This approach ensures that the Data Migrator and the LDES Server can both work on their own pace using the Kafka topic as a buffer.
